@@ -1,19 +1,15 @@
 ![Rayunara · Founder of Drakis](assets/rayunara.png)
 
-I’m Ray, an **AI-augmented entrepreneur and digital product architect**. I founded **Drakis** to build an independent software business where I can shape both the products and the way they’re made.
+I’m **Ray**. I founded **Drakis** so I could shape every part of the software I build, from the problems I choose to solve to the behaviour of a single button.
 
-## What I do
+## What should Undo do?
 
-**Product strategy.** I decide which problems are worth solving, who stands to benefit and what a first version needs to prove.
+Imagine you’ve just spent ten minutes adjusting a sound mix. You want to hear the previous version again, but you don’t want to lose the one you just made.
 
-**Product architecture and creative direction.** I map out how the parts fit together and how people will use them. That includes the visual identity, the language of the interface and what happens when something goes wrong.
+That’s why I designed **Undo** in **Drakis Control Panel** as a preview. You can listen to the previous mix while your current settings stay intact, then choose which one to keep.
 
-**AI-assisted development.** I direct AI agents through research, prototyping, implementation and testing. I review the work, challenge the assumptions and make the final call on what’s ready to release.
+## How I build
 
-## Building Drakis
+I set the product strategy, map out the architecture and direct the visual design. I use AI agents to research alternatives, prototype ideas, write code and test changes.
 
-One question drives my work at Drakis. How much can a single founder build with AI while keeping a clear creative direction?
-
-Part of my answer is to make design decisions testable. I record what I want someone to be able to do, why it matters and how I’ll check that it still works after the next change.
-
-For example, I wanted people to be able to compare two sound setups without losing either. In Drakis Control Panel, **Undo** brings the previous mix back for a preview. The current mix stays in place until you decide which one to keep.
+I turn design decisions into checks I can repeat. For the mixer, that means trying both paths after a change. Can I keep the new mix? Can I restore the old one? I review the results and make the final call on what’s ready to release.
