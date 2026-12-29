@@ -12,7 +12,7 @@ Every Drakis product should have its own identity, shaped by the people who use 
 
 I’m developing [Drakis Control Panel](https://drakis.eu/), a Windows application that brings desktop appearance, sound and compatible lighting together. You can preview a design across the control panel, game overlay and alerts before applying it.
 
-**Drakis Sector** is a Space Station 14 roleplay project based on Hardlight. I’m designing The Citadel as a home station where players can meet between rounds.
+**Drakis Sector** is a custom Space Station 14 roleplay server I’m developing from a fork of Hardlight. One of its planned features is The Citadel, a home station where players can meet between rounds.
 
 ## Professional focus
 
