@@ -2,26 +2,24 @@
 
 ## About me
 
-I'm Ray, founder of **Drakis**, an independent software venture dedicated to developing professional software across a diverse range of applications.
+I'm Ray, founder of **Drakis**, an independent software venture focused on developing professional software across a range of disciplines.
 
-As an AI-augmented entrepreneur and digital product architect, I bring together product strategy, software architecture, creative direction and technology to turn ideas into functional, thoughtfully designed products.
+I lead product strategy, software design and creative direction, working with artificial intelligence throughout research, development and quality assurance. I remain responsible for the decisions, standards and direction behind each product.
 
 ## Drakis
 
-I founded Drakis with the ambition of building an independent software business defined by quality, precision and attention to detail.
-
-My vision is to develop a diverse portfolio of software products, each with its own distinct identity, purpose and audience, while maintaining a consistent standard of craftsmanship across everything we create.
+Every Drakis product should have its own identity, shaped by the people who use it and the problems it solves. What connects them is a shared commitment to intuitive interaction, dependable behaviour and deliberate design.
 
 ## Professional focus
 
-- **Product strategy** — Identifying opportunities and defining product direction.
-- **Software architecture** — Designing structured, maintainable and scalable solutions.
-- **Creative direction** — Establishing visual identities and cohesive user experiences.
-- **AI-assisted development** — Integrating artificial intelligence throughout research, development and quality assurance.
-- **Operational excellence** — Developing the standards and processes behind Drakis.
+- **Product Strategy** — Deciding which problems are worth solving, who they affect and what to build first.
+- **Software Architecture** — Structuring software so individual components can be tested, maintained and extended.
+- **Creative Direction** — Shaping each product's visual identity and the way people interact with it.
+- **AI-Assisted Development** — Using AI to explore alternatives, implement features and review changes.
+- **Quality Assurance & Engineering Standards** — Setting acceptance criteria and testing everyday tasks, error handling and recovery.
 
 ## Philosophy
 
-I believe the quality of software is reflected in the smallest details. How intuitively it behaves, how reliably it performs and how naturally it fits into someone's everyday life.
+I believe good software earns trust through everyday use. The clarity of an interface, the reliability of an action and the care taken when something goes wrong all contribute to that trust.
 
-That belief is at the heart of Drakis.
+My ambition for Drakis is to create software that people genuinely enjoy using and can confidently depend on.
