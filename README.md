@@ -10,6 +10,8 @@ I lead product strategy, software design and creative direction, working with ar
 
 Every Drakis product should have its own identity, shaped by the people who use it and the problems it solves. What connects them is a shared commitment to intuitive interaction, dependable behaviour and deliberate design.
 
+I’m developing [Drakis Control Panel](https://drakis.eu/), a Windows application that brings desktop appearance, sound and compatible lighting together. You can preview a design across the control panel, game overlay and alerts before applying it.
+
 ## Professional focus
 
 - **Product Strategy** — Deciding which problems are worth solving, who they affect and what to build first.
