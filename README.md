@@ -1,4 +1,4 @@
-![Rayunara · Founder of Drakis](assets/rayunara.png)
+![Rayunara with the Drakis fox emblem](assets/rayunara.png)
 
 ## About me
 
