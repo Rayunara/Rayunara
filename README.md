@@ -10,7 +10,7 @@ I lead product strategy, software design and creative direction, working with ar
 
 Every Drakis product should have its own identity, shaped by the people who use it and the problems it solves. What connects them is a shared commitment to intuitive interaction, dependable behaviour and deliberate design.
 
-I’m developing [Drakis Control Panel](https://drakis.eu/), a Windows application that brings desktop appearance, sound and compatible lighting together. You can preview a design across the control panel, game overlay and alerts before applying it.
+I’m developing [Drakis Desktop](https://drakis.eu/), a Windows application that brings desktop appearance, sound and compatible lighting together. You can preview a design across the control panel, game overlay and alerts before applying it.
 
 **Drakis Sector** is a custom Space Station 14 roleplay server I’m developing from a fork of Hardlight. One of its planned features is The Citadel, a home station where players can meet between rounds.
 
