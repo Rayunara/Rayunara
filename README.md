@@ -13,10 +13,9 @@ Outside work, I’m always happy to talk games and compare PC setups.
 
 **Windows** · [Private beta](https://drakis.eu/#support) · Downloads closed
 
-Drakis Control Panel brings desktop appearance, sound and compatible lighting together.
+I’m developing a Windows app for customising desktop appearance, sound and lighting on compatible devices.
 
-- [Appearance Studio](https://drakis.eu/#appearance) lets you compare designs across the panel, game overlay and alerts before applying changes.
-- [Sound Studio](https://drakis.eu/#sound) pauses typing sounds and volume clicks when it can’t tell whether you’re on a call.
+[View the product overview](https://drakis.eu/)
 
 ### Drakis Sector
 
