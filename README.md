@@ -28,11 +28,8 @@ I’m building a custom roleplay server from a fork of Hardlight.
 
 ## How I work
 
-*What happens if the software gets it wrong?*<br>
-For Sound Studio, I’d rather miss a click than interrupt a conversation.
-
-I use AI to explore ideas, write code and test changes.<br>
-I set the requirements, review the results and decide what ships.
+I set the product requirements and use AI to explore designs, write code and run tests.<br>
+I review the changes and decide what’s ready for release.
 
 ## Business & collaboration
 
