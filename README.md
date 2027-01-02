@@ -1,29 +1,21 @@
 ![Drakis wordmark and silver fox emblem](assets/drakis-alloy.gif)
 
-## About me
+I’m **Ray**, founder of **Drakis**, an independent software studio. I lead product design, software architecture and creative direction.
 
-I'm Ray, founder of **Drakis**, an independent software venture focused on developing professional software across a range of disciplines.
+## What I’m building
 
-I lead product strategy, software design and creative direction, working with artificial intelligence throughout research, development and quality assurance. I remain responsible for the decisions, standards and direction behind each product.
+**[Drakis Desktop](https://drakis.eu/)** brings appearance, sound and compatible lighting together on Windows. In [Appearance Studio](https://drakis.eu/#appearance), you can compare a new design with your current one across the control panel, game overlay and alerts before applying it. Desktop is in [private beta](https://drakis.eu/#support). Public downloads are closed.
 
-## Drakis
+**Drakis Sector** is a Space Station 14 roleplay server I’m developing from a fork of Hardlight. I’m planning a home station called **The Citadel** where players could meet between rounds.
 
-Every Drakis product should have its own identity, shaped by the people who use it and the problems it solves. What connects them is a shared commitment to intuitive interaction, dependable behaviour and deliberate design.
+## How I work
 
-I’m developing [Drakis Desktop](https://drakis.eu/), a Windows application that brings desktop appearance, sound and compatible lighting together. You can preview a design across the control panel, game overlay and alerts before applying it.
+What should a desktop app do when it can’t tell whether you’re on a call? In [Sound Studio](https://drakis.eu/#sound), typing sounds and volume clicks pause when call status is unclear. I’d rather miss a click than interrupt a conversation.
 
-**Drakis Sector** is a custom Space Station 14 roleplay server I’m developing from a fork of Hardlight. One of its planned features is The Citadel, a home station where players can meet between rounds.
+I use AI to explore ideas, write code and test changes. I set the requirements, review the results and decide what ships.
 
-## Professional focus
+## Get in touch
 
-- **Product Strategy** — Deciding which problems are worth solving, who they affect and what to build first.
-- **Software Architecture** — Structuring software so individual components can be tested, maintained and extended.
-- **Creative Direction** — Shaping each product's visual identity and the way people interact with it.
-- **AI-Assisted Development** — Using AI to explore alternatives, implement features and review changes.
-- **Quality Assurance & Engineering Standards** — Setting acceptance criteria and testing everyday tasks, error handling and recovery.
+I’m always happy to talk games and compare PC setups.
 
-## Philosophy
-
-I believe good software earns trust through everyday use. The clarity of an interface, the reliability of an action and the care taken when something goes wrong all contribute to that trust.
-
-My ambition for Drakis is to create software that people genuinely enjoy using and can confidently depend on.
+For **business or collaboration**, email [support@drakis.eu](mailto:support@drakis.eu?subject=Work%20with%20Ray) with “Work with Ray” in the subject and a sentence about your project.
