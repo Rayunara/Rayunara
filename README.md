@@ -1,4 +1,4 @@
-![Rayunara with the Drakis fox emblem](assets/rayunara.png)
+![Drakis wordmark and silver fox emblem](assets/drakis-alloy.gif)
 
 ## About me
 
